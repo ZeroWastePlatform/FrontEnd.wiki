@@ -48,7 +48,7 @@
 </div>
 ```
 ### 이미지 예시
-
+![133806476-1e36da26-a158-4645-b2dc-b365e95074bf](https://user-images.githubusercontent.com/102564722/210159745-693d7f31-485a-4c57-afed-3fd09508ce29.png)
 
 ## 주의사항
 
