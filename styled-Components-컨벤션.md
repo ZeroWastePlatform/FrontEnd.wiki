@@ -57,6 +57,4 @@
 Box 라는 이름을 사용해주세요!
 
 ## 레퍼런스
-[Styled Components : Naming Convention](https://github.co
-***
-m/Hi-Fi-Club/FE/wiki/Styled-Components-%3A-Naming-Convention)
+[Styled Components : Naming Convention](https://github.com/Hi-Fi-Club/FE/wiki/Styled-Components-%3A-Naming-Convention)
